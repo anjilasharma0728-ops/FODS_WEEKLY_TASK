@@ -1,0 +1,6 @@
+product_id,product_name,category,price,stock_quantity
+A001,MacBook,Electronics,850.00,12
+A002,Headphone,Electronics,15.50,50
+A003,Book,Stationery,3.25,100
+A004,Bottle,Accessories,8.99,30 
+A005,Monitor,Electronics,25000,25

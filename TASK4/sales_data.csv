@@ -1,0 +1,11 @@
+Product,Quantity,Unit_Price,Discount,Total_Sales,Rating,Store_Location,Revenue
+Laptop,10,12000,500,119500,4.8,Kathmandu,120000
+Mouse,15,20,50,200,4.5,Pokhara,300
+Keyboard,15,35,50,450,4.2,Lalitpur,525
+Monitor,20,1500,500,29500,4.7,Bhaktapur,30000
+Printer,10,4500,500,44500,4.0,Kathmandu,45000
+Tablet,25,1000,500,249500,4.6,Pokhara,250000
+Phone,20,2500,500,49500,4.9,Lalitpur,50000
+Speaker,15,500,50,7500,4.3,Bhaktapur,7500
+Headphones,20,110,1800,400,4.4,Kathmandu,2200
+Camera,25,280,500,6500,4.8,Pokhara,7000

@@ -1,0 +1,11 @@
+Product,Quantity,Unit_Price,Discount,Total_Sales,Rating,Store_Location,Revenue,Tax_Amount,Sales_Category
+Laptop,10,12000,500,119500,4.8,Kathmandu,120000,17925.0,Executive Tier
+Mouse,15,20,50,200,4.5,Pokhara,300,30.0,Low Volume
+Keyboard,15,35,50,450,4.2,Lalitpur,525,67.5,Low Volume
+Monitor,20,1500,500,29500,4.7,Bhaktapur,30000,4425.0,Executive Tier
+Printer,10,4500,500,44500,4.0,Kathmandu,45000,6675.0,Executive Tier
+Tablet,25,1000,500,249500,4.6,Pokhara,250000,37425.0,Executive Tier
+Phone,20,2500,500,49500,4.9,Lalitpur,50000,7425.0,Executive Tier
+Speaker,15,500,50,7500,4.3,Bhaktapur,7500,1125.0,Executive Tier
+Headphones,20,110,1800,400,4.4,Kathmandu,2200,60.0,Low Volume
+Camera,25,280,500,6500,4.8,Pokhara,7000,975.0,Executive Tier
